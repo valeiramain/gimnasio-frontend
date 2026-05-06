@@ -1,0 +1,1 @@
+const urlSocios = import.meta.env.VITE_SOCIO;
