@@ -1,53 +1,42 @@
 import React from 'react'
 import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router";
+import logo from '../../assets/logo.svg'
 
 const Footer = () => {
-  return ( <footer className="footer">
-            <Container className='text-center bg-body-tertiary' >
+  return (
+     <footer className=" p-3 bg-body-tertiary ">
+            
                 <Row className="gy-4">
-
-                    {/* Logo + descripción */}
-                    <Col xs={12} md={4}>
-                        {/* <Link className="footer-logo text-warning">
-                            <i className="bi bi-code-slash"></i> CODE
-                        </Link> */}
-                        <p className="footer-text">
-                            Soluciones de programación hechas a medida. Desarrollo web, móvil,
-                            automatizaciones y más.
-                        </p>
-                    </Col>
+                   
 
                     {/* Enlaces rápidos */}
-                    <Col xs={6} md={2}>
-                        <h5 className="footer-title">Enlaces</h5>
-                        <ul className="footer-links">
-                            {/* <li><Link to="/">Inicio</Link></li>
-                            <li><Link to="/servicios">Servicios</Link></li>
-                            <li><Link to="/nosotros">Nosotros</Link></li>
-                            <li><Link to="/contacto">Contacto</Link></li> */}
+                    <Col xs={12} md={4}>
+                        <h5 >Contacto</h5>
+                        <ul>
+                            <li><i className="bi bi-geo-alt"></i> Av Corrientes 1234, CABA</li>
+                            <li><i className="bi bi-telephone"></i> +54 11 1234-5678</li>
+                            <li><i className="bi bi-envelope"></i> info@fitzone.com.ar</li>
                         </ul>
                     </Col>
 
                     {/* Categorías */}
-                    <Col xs={6} md={3}>
-                        <h5 className="footer-title">Categorías</h5>
-                        <ul className="footer-links">
-                            {/* <li><Link to="/web">Desarrollo Web</Link></li>
-                            <li><Link to="/mobile">Apps Móviles</Link></li>
-                            <li><Link to="/backend">Backend & APIs</Link></li>
-                            <li><Link to="/automatizacion">Automatización</Link></li> */}
+                    <Col xs={12} md={4}>
+                        <h5>Horarios</h5>
+                        <ul>
+                           <li>Lunes a Viernes 6:00 - 23:00</li>
+                           <li>Sábados 8:00 - 20:00</li>
+                           <li>Domingos 9:00 - 14:00</li>
                         </ul>
                     </Col>
 
                     {/* Redes sociales */}
-                    <Col xs={12} md={3}>
+                    <Col xs={12} md={4}>
                         <h5 className="footer-title">Síguenos</h5>
                         <div className="footer-socials">
-                            {/* <Link to="/"><i className="bi bi-facebook"></i></Link>
-                            <Link to="/"><i className="bi bi-instagram"></i></Link>
-                            <Link to="/"><i className="bi bi-github"></i></Link>
-                            <Link to="/"><i className="bi bi-linkedin"></i></Link> */}
+                            <i className="bi bi-facebook me-2"></i>
+                            <i className="bi bi-instagram me-2"></i>
+                            <i className="bi bi-linkedin"></i>
                         </div>
                     </Col>
 
@@ -57,7 +46,7 @@ const Footer = () => {
                 <div className="footer-bottom">
                     © {new Date().getFullYear()}<i className="bi bi-code-slash ms-3"></i> CODE — Todos los derechos reservados.
                 </div>
-            </Container>
+            
         </footer>
   )
 }
