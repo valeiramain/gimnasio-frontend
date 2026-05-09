@@ -1,3 +1,9 @@
+
+* {
+ 
+     font-family: "Oswald", sans-serif !important;
+}
+
 #root {
   /* Asegura que el contenedor ocupe al menos toda la altura de la ventana */
   min-height: 100vh;
@@ -5,11 +11,15 @@
   display: flex;
   /* Alinea los hijos verticalmente */
   flex-direction: column;
-
-  
 }
+
+
 
 main {
 /* Esto hace que el contenido principal ocupe todo el espacio disponible */
   flex-grow: 1;
+}
+
+.verde{
+   color:#4A9B6F
 }
