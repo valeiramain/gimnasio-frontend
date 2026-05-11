@@ -24,7 +24,7 @@ const Planes = () => {
                                    Mensual Multisede.
                                    Incluye acceso a un mes completo de gimnasio en cualquiera de nuestras sedes
                                 </Card.Text>
-                                <Button variant="primary">Inscribirme Ahora</Button>
+                                <Button variant="primary" className='btn-verde'>Inscribirme Ahora</Button>
                             </Card.Body>
                         </Card>
                     </Col>
@@ -37,7 +37,7 @@ const Planes = () => {
                                    Mensual en Sede a elección.
                                    Incluye acceso a un mes completo de gimnasio sólo para realizar actividades de musculación.
                                 </Card.Text>
-                                <Button variant="primary">Inscribirme Ahora</Button>
+                                <Button variant="primary" className='btn-verde'>Inscribirme Ahora</Button>
                             </Card.Body>
                         </Card>
                     </Col>
@@ -50,7 +50,7 @@ const Planes = () => {
                                    Mensual en Sede a elección.
                                    Incluye acceso a un mes completo de gimnasio sólo para asistir a Clases.
                                 </Card.Text>
-                                <Button variant="primary">Inscribirme Ahora</Button>
+                                <Button variant="primary" className='btn-verde'>Inscribirme Ahora</Button>
                             </Card.Body>
                         </Card>
                     </Col>

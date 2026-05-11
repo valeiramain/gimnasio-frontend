@@ -59,3 +59,21 @@ main {
 .card-plan .btn:hover {
     background-color: #2E7D52;
 }
+
+.btn-verde {
+    background-color: #4A9B6F !important;
+    border: none !important;
+    color: white !important;
+}
+
+.btn-verde:hover {
+    background-color: #2E7D52 !important;
+}
+
+/* Formulario CRUD socios */
+.img-formulario {
+    object-fit: cover;
+    width: 80%;
+    height: 80%;
+    border-radius: 12px;
+}

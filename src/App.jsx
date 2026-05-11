@@ -11,6 +11,7 @@ import Sedes from "./components/pages/Sedes";
 import Swal from "sweetalert2";
 
 import './App.css'
+import FormularioSocio from "./components/pages/FormularioSocio";
 
 function App() {
 
@@ -23,6 +24,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Inicio></Inicio>} />
           <Route path="/planes" element={<Planes></Planes>} />
+          <Route path="/planes/socios" element={<FormularioSocio></FormularioSocio>} />
           <Route path="/sedes" element={<Sedes></Sedes>} />
           <Route path="*" element={<Error404></Error404>}></Route>
         </Routes>
