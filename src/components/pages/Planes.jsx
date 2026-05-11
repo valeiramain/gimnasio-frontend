@@ -13,47 +13,44 @@ const Planes = () => {
                 <h2 className="verde display-4">EMPEZA HOY CON LA MEJOR OPCIÓN</h2>
             </section>
 
-            <section className='mb-5 container'>
+            <section className='my-5 container'>
                 {/* sistema de grillas con las cards */}
                 <Row xs={1} md={3} className="g-4">
                     <Col>
-                        <Card>
-                            <Card.Img variant="top" src="holder.js/100px180" />
+                       <Card className='card-plan text-center h-100'>
                             <Card.Body>
-                                <Card.Title>Card Title</Card.Title>
+                                <Card.Title className='display-5'>FitZone Full</Card.Title>
                                 <Card.Text>
-                                    Some quick example text to build on the card title and make up the
-                                    bulk of the card's content.
+                                   Mensual Multisede.
+                                   Incluye acceso a un mes completo de gimnasio en cualquiera de nuestras sedes
                                 </Card.Text>
-                                <Button variant="primary">Go somewhere</Button>
+                                <Button variant="primary">Inscribirme Ahora</Button>
                             </Card.Body>
                         </Card>
                     </Col>
 
                     <Col>
-                        <Card>
-                            <Card.Img variant="top" src="holder.js/100px180" />
+                        <Card className='card-plan text-center h-100'>
                             <Card.Body>
-                                <Card.Title>Card Title</Card.Title>
+                                <Card.Title className='display-5'>Musculación</Card.Title>
                                 <Card.Text>
-                                    Some quick example text to build on the card title and make up the
-                                    bulk of the card's content.
+                                   Mensual en Sede a elección.
+                                   Incluye acceso a un mes completo de gimnasio sólo para realizar actividades de musculación.
                                 </Card.Text>
-                                <Button variant="primary">Go somewhere</Button>
+                                <Button variant="primary">Inscribirme Ahora</Button>
                             </Card.Body>
                         </Card>
                     </Col>
 
                     <Col>
-                        <Card>
-                            <Card.Img variant="top" src="holder.js/100px180" />
+                       <Card className='card-plan text-center h-100'>
                             <Card.Body>
-                                <Card.Title>Card Title</Card.Title>
+                                <Card.Title className='display-5'>Clases</Card.Title>
                                 <Card.Text>
-                                    Some quick example text to build on the card title and make up the
-                                    bulk of the card's content.
+                                   Mensual en Sede a elección.
+                                   Incluye acceso a un mes completo de gimnasio sólo para asistir a Clases.
                                 </Card.Text>
-                                <Button variant="primary">Go somewhere</Button>
+                                <Button variant="primary">Inscribirme Ahora</Button>
                             </Card.Body>
                         </Card>
                     </Col>

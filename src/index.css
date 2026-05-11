@@ -23,3 +23,39 @@ main {
 .verde{
    color:#4A9B6F
 }
+
+
+/* diseño de card de planes del gimnasio */
+.card-plan {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card-plan:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.25);
+}
+
+.card-plan .card-title {
+    color: #4A9B6F;
+    font-weight: 500;
+}
+
+.card-plan .card-text {
+    color: #cccccc;
+}
+
+.card-plan .btn {
+    background-color: #4A9B6F;
+    border: none;
+    color: #ffffff;
+}
+
+.card-plan .btn:hover {
+    background-color: #2E7D52;
+}

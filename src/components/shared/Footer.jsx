@@ -42,7 +42,7 @@ const Footer = () => {
                 </Row>
 
                 {/* Línea inferior */}
-                <div className="mt-3 verde">
+                <div className="mt-3 verde text-center">
                     © {new Date().getFullYear()}<i className="bi bi-code-slash ms-3"></i> CODE — Todos los derechos reservados.
                 </div>
             
